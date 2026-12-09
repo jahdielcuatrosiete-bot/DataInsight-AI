@@ -1,0 +1,121 @@
+﻿fecha,producto,categoria,precio,cantidad,stock
+2025-01-01,Leche 1 L,Lácteos,27.50,2,2
+2025-01-03,Queso 400 g,Lácteos,68.00,4,5
+2025-01-05,Agua 1.5 L,Bebidas,18.00,6,8
+2025-01-07,Jugo 1 L,Bebidas,32.00,8,11
+2025-01-09,Jabón,Limpieza,22.00,2,14
+2025-01-11,Detergente,Limpieza,55.00,4,17
+2025-01-13,Manzana 1 kg,Frutas y verduras,42.00,6,20
+2025-01-15,Plátano 1 kg,Frutas y verduras,25.00,8,23
+2025-01-17,Pasta 200 g,Abarrotes,16.00,2,26
+2025-01-19,Arroz 1 kg,Abarrotes,29.50,4,29
+2025-02-01,Jugo 1 L,Bebidas,32.00,3,4
+2025-02-03,Jabón,Limpieza,22.00,5,7
+2025-02-05,Detergente,Limpieza,55.00,7,10
+2025-02-07,Manzana 1 kg,Frutas y verduras,42.00,1,13
+2025-02-09,Plátano 1 kg,Frutas y verduras,25.00,3,16
+2025-02-11,Pasta 200 g,Abarrotes,16.00,5,19
+2025-02-13,Arroz 1 kg,Abarrotes,29.50,7,22
+2025-02-15,Frijol 1 kg,Abarrotes,38.00,1,25
+2025-02-17,Aceite 1 L,Abarrotes,48.00,3,28
+2025-02-19,Leche 1 L,Lácteos,27.50,5,31
+2025-03-01,Manzana 1 kg,Frutas y verduras,42.00,4,6
+2025-03-03,Plátano 1 kg,Frutas y verduras,25.00,6,9
+2025-03-05,Pasta 200 g,Abarrotes,16.00,8,12
+2025-03-07,Arroz 1 kg,Abarrotes,29.50,2,15
+2025-03-09,Frijol 1 kg,Abarrotes,38.00,4,18
+2025-03-11,Aceite 1 L,Abarrotes,48.00,6,21
+2025-03-13,Leche 1 L,Lácteos,27.50,8,24
+2025-03-15,Queso 400 g,Lácteos,68.00,2,27
+2025-03-17,Agua 1.5 L,Bebidas,18.00,4,30
+2025-03-19,Jugo 1 L,Bebidas,32.00,6,33
+2025-04-01,Arroz 1 kg,Abarrotes,29.50,5,8
+2025-04-03,Frijol 1 kg,Abarrotes,38.00,7,11
+2025-04-05,Aceite 1 L,Abarrotes,48.00,1,14
+2025-04-07,Leche 1 L,Lácteos,27.50,3,17
+2025-04-09,Queso 400 g,Lácteos,68.00,5,20
+2025-04-11,Agua 1.5 L,Bebidas,18.00,7,23
+2025-04-13,Jugo 1 L,Bebidas,32.00,1,26
+2025-04-15,Jabón,Limpieza,22.00,3,29
+2025-04-17,Detergente,Limpieza,55.00,5,32
+2025-04-19,Manzana 1 kg,Frutas y verduras,42.00,7,0
+2025-05-01,Leche 1 L,Lácteos,27.50,6,10
+2025-05-03,Queso 400 g,Lácteos,68.00,8,13
+2025-05-05,Agua 1.5 L,Bebidas,18.00,2,16
+2025-05-07,Jugo 1 L,Bebidas,32.00,4,19
+2025-05-09,Jabón,Limpieza,22.00,6,22
+2025-05-11,Detergente,Limpieza,55.00,8,25
+2025-05-13,Manzana 1 kg,Frutas y verduras,42.00,2,28
+2025-05-15,Plátano 1 kg,Frutas y verduras,25.00,4,31
+2025-05-17,Pasta 200 g,Abarrotes,16.00,6,34
+2025-05-19,Arroz 1 kg,Abarrotes,29.50,8,2
+2025-06-01,Jugo 1 L,Bebidas,32.00,7,12
+2025-06-03,Jabón,Limpieza,22.00,1,15
+2025-06-05,Detergente,Limpieza,55.00,3,18
+2025-06-07,Manzana 1 kg,Frutas y verduras,42.00,5,21
+2025-06-09,Plátano 1 kg,Frutas y verduras,25.00,7,24
+2025-06-11,Pasta 200 g,Abarrotes,16.00,1,27
+2025-06-13,Arroz 1 kg,Abarrotes,29.50,3,30
+2025-06-15,Frijol 1 kg,Abarrotes,38.00,5,33
+2025-06-17,Aceite 1 L,Abarrotes,48.00,7,1
+2025-06-19,Leche 1 L,Lácteos,27.50,1,4
+2025-07-01,Manzana 1 kg,Frutas y verduras,42.00,8,14
+2025-07-03,Plátano 1 kg,Frutas y verduras,25.00,2,17
+2025-07-05,Pasta 200 g,Abarrotes,16.00,4,20
+2025-07-07,Arroz 1 kg,Abarrotes,29.50,6,23
+2025-07-09,Frijol 1 kg,Abarrotes,38.00,8,26
+2025-07-11,Aceite 1 L,Abarrotes,48.00,2,29
+2025-07-13,Leche 1 L,Lácteos,27.50,4,32
+2025-07-15,Queso 400 g,Lácteos,68.00,6,0
+2025-07-17,Agua 1.5 L,Bebidas,18.00,8,3
+2025-07-19,Jugo 1 L,Bebidas,32.00,2,6
+2025-08-01,Arroz 1 kg,Abarrotes,29.50,1,16
+2025-08-03,Frijol 1 kg,Abarrotes,38.00,3,19
+2025-08-05,Aceite 1 L,Abarrotes,48.00,5,22
+2025-08-07,Leche 1 L,Lácteos,27.50,7,25
+2025-08-09,Queso 400 g,Lácteos,68.00,1,28
+2025-08-11,Agua 1.5 L,Bebidas,18.00,3,31
+2025-08-13,Jugo 1 L,Bebidas,32.00,5,34
+2025-08-15,Jabón,Limpieza,22.00,7,2
+2025-08-17,Detergente,Limpieza,55.00,1,5
+2025-08-19,Manzana 1 kg,Frutas y verduras,42.00,3,8
+2025-09-01,Leche 1 L,Lácteos,27.50,2,18
+2025-09-03,Queso 400 g,Lácteos,68.00,4,21
+2025-09-05,Agua 1.5 L,Bebidas,18.00,6,24
+2025-09-07,Jugo 1 L,Bebidas,32.00,8,27
+2025-09-09,Jabón,Limpieza,22.00,2,30
+2025-09-11,Detergente,Limpieza,55.00,4,33
+2025-09-13,Manzana 1 kg,Frutas y verduras,42.00,6,1
+2025-09-15,Plátano 1 kg,Frutas y verduras,25.00,8,4
+2025-09-17,Pasta 200 g,Abarrotes,16.00,2,7
+2025-09-19,Arroz 1 kg,Abarrotes,29.50,4,10
+2025-10-01,Jugo 1 L,Bebidas,32.00,3,20
+2025-10-03,Jabón,Limpieza,22.00,5,23
+2025-10-05,Detergente,Limpieza,55.00,7,26
+2025-10-07,Manzana 1 kg,Frutas y verduras,42.00,1,29
+2025-10-09,Plátano 1 kg,Frutas y verduras,25.00,3,32
+2025-10-11,Pasta 200 g,Abarrotes,16.00,5,0
+2025-10-13,Arroz 1 kg,Abarrotes,29.50,7,3
+2025-10-15,Frijol 1 kg,Abarrotes,38.00,1,6
+2025-10-17,Aceite 1 L,Abarrotes,48.00,3,9
+2025-10-19,Leche 1 L,Lácteos,27.50,5,12
+2025-11-01,Manzana 1 kg,Frutas y verduras,42.00,4,22
+2025-11-03,Plátano 1 kg,Frutas y verduras,25.00,6,25
+2025-11-05,Pasta 200 g,Abarrotes,16.00,8,28
+2025-11-07,Arroz 1 kg,Abarrotes,29.50,2,31
+2025-11-09,Frijol 1 kg,Abarrotes,38.00,4,34
+2025-11-11,Aceite 1 L,Abarrotes,48.00,6,2
+2025-11-13,Leche 1 L,Lácteos,27.50,8,5
+2025-11-15,Queso 400 g,Lácteos,68.00,2,8
+2025-11-17,Agua 1.5 L,Bebidas,18.00,4,11
+2025-11-19,Jugo 1 L,Bebidas,32.00,6,14
+2025-12-01,Arroz 1 kg,Abarrotes,29.50,5,24
+2025-12-03,Frijol 1 kg,Abarrotes,38.00,7,27
+2025-12-05,Aceite 1 L,Abarrotes,48.00,1,30
+2025-12-07,Leche 1 L,Lácteos,27.50,3,33
+2025-12-09,Queso 400 g,Lácteos,68.00,5,1
+2025-12-11,Agua 1.5 L,Bebidas,18.00,7,4
+2025-12-13,Jugo 1 L,Bebidas,32.00,1,7
+2025-12-15,Jabón,Limpieza,22.00,3,10
+2025-12-17,Detergente,Limpieza,55.00,5,13
+2025-12-19,Manzana 1 kg,Frutas y verduras,42.00,7,16

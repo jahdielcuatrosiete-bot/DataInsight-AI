@@ -1,0 +1,18 @@
+GUION CORTO PARA PRESENTAR DATAINSIGHT AI
+
+Hola, mi proyecto se llama DataInsight AI y analiza ventas e inventario de una tienda.
+La aplicación permite consultar, agregar, modificar y eliminar ventas. Los registros se guardan en SQLite y se pueden buscar y filtrar.
+
+En la pestaña de análisis muestro cuatro gráficas: barras para comparar categorías, histograma para ver cómo se distribuyen los importes, dispersión para comparar cantidad y total, y regresión lineal para estimar ventas.
+
+La regresión aprende una tendencia a partir de las ventas mensuales. El usuario selecciona un periodo y el sistema muestra una estimación numérica y la marca en la gráfica. Es una estimación basada en los datos de demostración, no una garantía de venta real.
+
+El chatbot se conecta con un servidor MCP. MCP permite que un modelo o una aplicación use herramientas con nombres y funciones definidos. Aquí hay seis: consultar productos, revisar stock bajo, buscar producto, sumar ventas, calcular estadísticas y predecir ventas. En el modo de demostración puedo seleccionar una herramienta y comprobar que devuelve datos por MCP. Para que Gemini entienda preguntas abiertas y elija la herramienta se configura una clave API.
+
+En el código también apliqué conceptos del curso: clases para organizar datos y operaciones; map y filter para transformar y seleccionar registros; reduce para acumular; lambda para operaciones breves; funciones puras para obtener resultados sin cambiar datos externos; generadores con yield y next para producir datos bajo demanda; y llamadas anidadas cuando una función usa el resultado de otra.
+
+NOTAS IMPORTANTES
+- El archivo ventas.csv tiene 120 registros sintéticos para la demostración.
+- Antes de entregar, escribe tu nombre y grupo en la pestaña Acerca del proyecto.
+- Si el profesor exige respuestas de un LLM real, configura la clave Gemini API y demuestra esa conexión; el modo de demostración por sí solo no es una llamada a Gemini.
+- GitHub y las evidencias visuales todavía deben prepararse/subirse por el estudiante.
